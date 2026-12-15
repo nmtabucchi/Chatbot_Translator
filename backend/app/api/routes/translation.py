@@ -17,7 +17,6 @@ _service = TranslationService()
 def translate(request: TranslationRequest) -> TranslationResponse:
     """
     Traduce y corrige texto usando el LangGraph agent workflow.
-
     Route → Service → Graph → Agents
     """
     try:

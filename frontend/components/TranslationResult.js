@@ -11,7 +11,7 @@ export default function TranslationResult({ result }) {
       <Message label="Translation" content={result.translated_text} />
       <Message label="Correction" content={result.corrected_text} />
 
-      <div>
+      <div className="box_result">
         <h3 className="text-sm font-semibold text-gray-600 mb-1">Corrections</h3>
         {hasCorrections ? (
           <ul className="space-y-2">

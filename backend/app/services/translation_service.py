@@ -5,7 +5,6 @@ from app.models.translation import Correction, TranslationRequest, TranslationRe
 class TranslationService:
     """
     Orchestrates the translation workflow.
-
     La FastAPI route delega en este servicio en lugar de llamar directamente a los agentes.
     El servicio crea el estado inicial, ejecuta el workflow LangGraph,
     y asigna el estado final a una TranslationResponse.

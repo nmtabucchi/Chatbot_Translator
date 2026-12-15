@@ -31,7 +31,7 @@ export default function HomePage() {
   }
 
   return (
-    <main className="min-h-screen flex items-start justify-center py-12 px-4">
+    <main className="min-h-screen flex items-start justify-center py-12 px-4 background_color">
       <div className="w-full max-w-2xl bg-white rounded-lg shadow-md p-8">
         <h1 className="text-2xl font-bold text-center text-gray-900 mb-8">
           Translator + Corrector

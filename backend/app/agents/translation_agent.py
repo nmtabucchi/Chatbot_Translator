@@ -14,7 +14,6 @@ def _load_prompt(filename: str) -> str:
 def translation_agent(state: TranslationState) -> dict:
     """
     LangGraph node: Translation Agent.
-
     Este nodo se encarga ÚNICAMENTE de traducir el texto de entrada.
     Lee `input_text` y `target_language` del State compartido,
     invoca el LLM y escribe el resultado en `translated_text`.

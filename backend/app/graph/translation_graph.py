@@ -8,7 +8,6 @@ from app.graph.state import TranslationState
 def build_translation_graph():
     """
     Construye y compila el workflow de LangGraph.
-
     Flow:
         START → traducir (Translation Agent) → corregir (Correction Agent) → END
 
